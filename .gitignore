@@ -1,0 +1,6 @@
+agents/__pycache__/
+__pycache__/
+*.pyc
+.env
+applications.xlsx
+logs/

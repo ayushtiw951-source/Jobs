@@ -1,0 +1,67 @@
+Jane Doe
+Berlin, Germany  |  jane.doe@email.com  |  +49 176 1234 5678
+linkedin.com/in/janedoe  |  github.com/janedoe
+
+─────────────────────────────────────────────────────
+PROFESSIONAL SUMMARY
+─────────────────────────────────────────────────────
+Results-focused Business Analyst and Marketing Analytics professional with
+4+ years of experience translating complex data into actionable insights for
+e-commerce and SaaS companies. Proven record of reducing customer acquisition
+cost by 22% and improving funnel conversion by 18% through rigorous A/B
+testing and attribution modelling. Fluent in German and English.
+
+─────────────────────────────────────────────────────
+EXPERIENCE
+─────────────────────────────────────────────────────
+Business Analyst – GreenShop GmbH (Berlin)          Jan 2023 – Present
+- Led end-to-end requirements analysis for a €1.2 M platform migration,
+  cutting delivery time by 15% through stakeholder alignment workshops.
+- Built self-service SQL dashboards (Metabase) adopted by 40 non-technical
+  stakeholders, reducing ad-hoc data requests by 60%.
+- Owned weekly KPI reporting for 3 product lines; identified a €200 K
+  revenue leak in the checkout funnel that was fixed within 2 sprints.
+
+Marketing Analyst – AdScale AG (Munich)             Jul 2021 – Dec 2022
+- Managed Google Ads & Meta campaigns with a combined monthly budget of
+  €80 K; reduced CPA by 22% via audience segmentation experiments.
+- Developed multi-touch attribution model in Python (pandas, sklearn),
+  shifting 30% of budget to higher-ROI channels.
+- Automated weekly reporting pipeline (Python + Google Sheets API),
+  saving the team ~6 hours per week.
+
+Junior Data Analyst – RetailNow GmbH (Hamburg)      Sep 2019 – Jun 2021
+- Cleaned and processed 2 M+ customer records for GDPR compliance audit.
+- Created cohort retention analysis that informed a loyalty programme
+  redesign, increasing 90-day retention by 12%.
+
+─────────────────────────────────────────────────────
+EDUCATION
+─────────────────────────────────────────────────────
+M.Sc. Business Analytics – Technische Universität Berlin         2019
+B.Sc. Business Administration – Ludwig-Maximilians-Universität   2017
+  Major: Marketing & Strategy | Thesis grade: 1.3 (with distinction)
+
+─────────────────────────────────────────────────────
+SKILLS
+─────────────────────────────────────────────────────
+Data & Analytics : Python (pandas, matplotlib, sklearn), SQL, R
+BI & Reporting  : Tableau, Power BI, Looker, Metabase, Google Data Studio
+Marketing Tools : Google Ads, Meta Ads Manager, HubSpot, Mailchimp
+Project Tools   : Jira, Confluence, Notion, Miro
+Languages       : German (native), English (C1), Spanish (B1)
+
+─────────────────────────────────────────────────────
+CERTIFICATIONS
+─────────────────────────────────────────────────────
+- Google Analytics 4 Certification (2023)
+- Meta Blueprint: Marketing Analytics Professional (2022)
+- AWS Certified Cloud Practitioner (2021)
+
+─────────────────────────────────────────────────────
+NOTABLE PROJECTS
+─────────────────────────────────────────────────────
+- Churn Prediction Model: Built gradient-boosting classifier (XGBoost)
+  predicting 30-day churn with 83% accuracy; deployed as internal API.
+- Price Elasticity Study: Analysed 500 K transactions to determine
+  optimal pricing tiers; findings contributed to 8% revenue lift.
